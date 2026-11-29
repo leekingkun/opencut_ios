@@ -1,0 +1,62 @@
+# THROWAWAY SPIKE. Not part of OpenCut.
+#
+# Question: can GPUI from Zed main (pinned commit) and OpenCut's desktop shell
+# build for the iOS simulator and render on a GitHub-hosted macOS runner?
+#
+# Two jobs run in parallel:
+#   1. upstream-example: upstream's own GPUI iOS example, unchanged. Checks the
+#      runner itself (toolchain, simulator, Metal rendering) without OpenCut.
+#   2. opencut-shell: OpenCut's desktop app built against Zed main.
+#
+# Every job pushes its logs and screenshots to `spike-results/<job>`.
+name: iOS spike (throwaway)
+
+on:
+  push:
+    branches: [main, "spike/**"]
+  workflow_dispatch:
+
+# A newer push to the same branch cancels the older run.
+concurrency:
+  group: ios-spike-${{ github.ref }}
+  cancel-in-progress: true
+
+# Only used to push results back to the `spike-results/*` branches.
+permissions:
+  contents: write
+
+jobs:
+  spike:
+    name: ${{ matrix.title }}
+    runs-on: macos-26
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: upstream-example
+            title: "1) Upstream GPUI iOS example"
+            package: spike-upstream-example
+            binary: spike-upstream-example
+            bundle-id: app.opencut.spike.upstream-example
+            app-name: SpikeUpstreamExample
+          - id: opencut-shell
+            title: "2) OpenCut desktop shell"
+            package: opencut-desktop
+            binary: opencut-desktop
+            bundle-id: app.opencut.spike.opencut-shell
+            app-name: OpenCutSpike
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Build, run in the simulator, collect results
+        uses: ./spike/ci/action
+        with:
+          package: ${{ matrix.package }}
+          binary: ${{ matrix.binary }}
+          bundle-id: ${{ matrix.bundle-id }}
+          app-name: ${{ matrix.app-name }}
+          results-branch: spike-results/${{ matrix.id }}
+          target: aarch64-apple-ios-sim
+          zed-rev: 9fa23a0cf0d173f29afc19998b029855ba298326

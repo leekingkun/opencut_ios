@@ -1,0 +1,112 @@
+name: iOS spike job
+description: >-
+  Builds one workspace package for the iOS simulator, runs it in an iPhone
+  simulator, and pushes logs and screenshots to a results branch.
+
+inputs:
+  package:
+    description: Workspace package to build.
+    required: true
+  binary:
+    description: Executable the package produces.
+    required: true
+  bundle-id:
+    description: CFBundleIdentifier of the generated app.
+    required: true
+  app-name:
+    description: Name of the generated .app bundle.
+    required: true
+  results-branch:
+    description: Branch the results folder is force-pushed to.
+    required: true
+  target:
+    description: Rust target to build for.
+    required: true
+  zed-rev:
+    description: Zed commit the GPUI crates are pinned to (part of the cache key).
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Record the environment
+      shell: bash
+      run: spike/ci/record-environment.sh
+
+    - name: Add the iOS simulator Rust target
+      shell: bash
+      run: |
+        rustup show
+        rustup target add "${{ inputs.target }}"
+
+    - name: Restore the cargo cache
+      id: cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          ~/.cargo/registry
+          ~/.cargo/git
+          target
+        key: ios-spike-cargo-${{ runner.arch }}-${{ inputs.zed-rev }}-v1
+
+    - name: Build and package
+      id: build
+      shell: bash
+      env:
+        PACKAGE: ${{ inputs.package }}
+        BINARY: ${{ inputs.binary }}
+        BUNDLE_ID: ${{ inputs.bundle-id }}
+        APP_NAME: ${{ inputs.app-name }}
+        IOS_TARGET: ${{ inputs.target }}
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        CARGO_TERM_COLOR: never
+        CARGO_PROFILE_DEV_DEBUG: line-tables-only
+        CARGO_INCREMENTAL: "0"
+        CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+      run: spike/ci/build-sim-app.sh
+
+    - name: Save the cargo cache
+      if: always()
+      continue-on-error: true
+      uses: actions/cache/save@v4
+      with:
+        path: |
+          ~/.cargo/registry
+          ~/.cargo/git
+          target
+        key: ${{ steps.cache.outputs.cache-primary-key }}
+
+    - name: Run in the simulator
+      if: steps.build.outcome == 'success'
+      shell: bash
+      env:
+        BINARY: ${{ inputs.binary }}
+        BUNDLE_ID: ${{ inputs.bundle-id }}
+      run: spike/ci/run-in-simulator.sh
+
+    - name: Collect diagnostics
+      if: always()
+      shell: bash
+      run: spike/ci/collect.sh
+
+    - name: Upload results as a workflow artifact
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: spike-results-${{ inputs.package }}
+        path: results/
+        if-no-files-found: warn
+
+    - name: Push the results branch
+      if: always()
+      shell: bash
+      env:
+        RESULTS_BRANCH: ${{ inputs.results-branch }}
+      run: spike/ci/push-results.sh
+
+    - name: Report the outcome
+      shell: bash
+      run: |
+        echo "status=$(cat results/status 2>/dev/null || echo missing)"
+        cat results/status-details.txt 2>/dev/null || true
+        test "$(cat results/status 2>/dev/null || echo missing)" = success

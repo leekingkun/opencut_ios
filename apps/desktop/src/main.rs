@@ -1,6 +1,5 @@
 use gpui::{
-    px, size, App, AppContext, Application, Bounds, SharedString, TitlebarOptions, WindowBounds,
-    WindowOptions,
+    px, size, App, AppContext, Bounds, SharedString, TitlebarOptions, WindowBounds, WindowOptions,
 };
 
 mod components;
@@ -31,7 +30,10 @@ fn main() {
         }
     }
 
-    Application::new().run(|cx: &mut App| {
+    // SPIKE ONLY: `gpui_platform::application()` picks the platform for the
+    // current OS (gpui_ios on iOS, the desktop backends elsewhere), where GPUI
+    // 0.2.2's `Application::new()` only knew the desktop ones.
+    gpui_platform::application().run(|cx: &mut App| {
         let bounds = Bounds::centered(None, size(px(960.), px(600.)), cx);
         cx.open_window(
             WindowOptions {
