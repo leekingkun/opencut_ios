@@ -1,0 +1,1 @@
+cargo build -p opencut-desktop --target aarch64-apple-ios-sim

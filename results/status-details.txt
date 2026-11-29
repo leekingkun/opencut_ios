@@ -1,0 +1,9 @@
+t=10s app_alive=yes
+t=20s app_alive=yes
+t=30s app_alive=yes
+t=40s app_alive=yes
+console exit=0
+-rw-r--r--@ 1 runner  staff   90429 Nov 29 14:43 /Users/runner/work/opencut_ios/opencut_ios/results/screenshot-1.png
+-rw-r--r--@ 1 runner  staff  164831 Nov 29 14:43 /Users/runner/work/opencut_ios/opencut_ios/results/screenshot-2.png
+-rw-r--r--@ 1 runner  staff   89575 Nov 29 14:44 /Users/runner/work/opencut_ios/opencut_ios/results/screenshot-3.png
+-rw-r--r--@ 1 runner  staff   90259 Nov 29 14:45 /Users/runner/work/opencut_ios/opencut_ios/results/screenshot-4.png
