@@ -22,9 +22,6 @@ inputs:
   target:
     description: Rust target to build for.
     required: true
-  zed-rev:
-    description: Zed commit the GPUI crates are pinned to (part of the cache key).
-    required: true
 
 # Scripts are called through bash and get their locations through the WORKSPACE
 # and TEMP_DIR variables, so they depend on neither the executable bit nor the
@@ -47,16 +44,6 @@ runs:
         rustup show
         rustup target add "$IOS_TARGET"
 
-    - name: Restore the cargo cache
-      id: cache
-      uses: actions/cache/restore@v4
-      with:
-        path: |
-          ~/.cargo/registry
-          ~/.cargo/git
-          target
-        key: ios-spike-cargo-${{ runner.arch }}-${{ inputs.zed-rev }}-v2
-
     - name: Build and package
       id: build
       shell: bash
@@ -74,17 +61,6 @@ runs:
         CARGO_INCREMENTAL: "0"
         CARGO_NET_GIT_FETCH_WITH_CLI: "true"
       run: bash spike/ci/build-sim-app.sh
-
-    - name: Save the cargo cache
-      if: always()
-      continue-on-error: true
-      uses: actions/cache/save@v4
-      with:
-        path: |
-          ~/.cargo/registry
-          ~/.cargo/git
-          target
-        key: ${{ steps.cache.outputs.cache-primary-key }}
 
     - name: Run in the simulator
       if: steps.build.outcome == 'success'
@@ -117,6 +93,7 @@ runs:
       shell: bash
       env:
         WORKSPACE: ${{ github.workspace }}
+        TEMP_DIR: ${{ runner.temp }}
         RESULTS_BRANCH: ${{ inputs.results-branch }}
       run: bash spike/ci/push-results.sh
 

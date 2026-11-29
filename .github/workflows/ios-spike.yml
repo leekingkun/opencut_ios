@@ -59,4 +59,3 @@ jobs:
           app-name: ${{ matrix.app-name }}
           results-branch: spike-results/${{ matrix.id }}
           target: aarch64-apple-ios-sim
-          zed-rev: 9fa23a0cf0d173f29afc19998b029855ba298326
