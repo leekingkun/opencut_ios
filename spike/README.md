@@ -31,6 +31,12 @@ artifact. `results/status` holds the outcome: `build failed`, `packaged`
 (built but the simulator step did not finish), a short failure description, or
 `success` (built, installed, and the app was still running after 40 seconds).
 
+The scripts are called through `bash` and receive their locations through
+`WORKSPACE` and `TEMP_DIR`, so they do not depend on the executable bit or on
+the runner's default `GITHUB_*` variables. The essentials (environment,
+build errors, simulator outcome) are also written as workflow annotations,
+which can be read through GitHub's API without signing in.
+
 ## Changes outside this folder
 
 - `Cargo.toml`: `gpui` now comes from the Zed git repository at the pinned

@@ -26,18 +26,26 @@ inputs:
     description: Zed commit the GPUI crates are pinned to (part of the cache key).
     required: true
 
+# Scripts are called through bash and get their locations through the WORKSPACE
+# and TEMP_DIR variables, so they depend on neither the executable bit nor the
+# runner's default GITHUB_* variables. Everything worth knowing from outside is
+# also written as a workflow annotation, which can be read without signing in.
 runs:
   using: composite
   steps:
     - name: Record the environment
       shell: bash
-      run: spike/ci/record-environment.sh
+      env:
+        WORKSPACE: ${{ github.workspace }}
+      run: bash spike/ci/record-environment.sh
 
     - name: Add the iOS simulator Rust target
       shell: bash
+      env:
+        IOS_TARGET: ${{ inputs.target }}
       run: |
         rustup show
-        rustup target add "${{ inputs.target }}"
+        rustup target add "$IOS_TARGET"
 
     - name: Restore the cargo cache
       id: cache
@@ -47,12 +55,14 @@ runs:
           ~/.cargo/registry
           ~/.cargo/git
           target
-        key: ios-spike-cargo-${{ runner.arch }}-${{ inputs.zed-rev }}-v1
+        key: ios-spike-cargo-${{ runner.arch }}-${{ inputs.zed-rev }}-v2
 
     - name: Build and package
       id: build
       shell: bash
       env:
+        WORKSPACE: ${{ github.workspace }}
+        TEMP_DIR: ${{ runner.temp }}
         PACKAGE: ${{ inputs.package }}
         BINARY: ${{ inputs.binary }}
         BUNDLE_ID: ${{ inputs.bundle-id }}
@@ -63,7 +73,7 @@ runs:
         CARGO_PROFILE_DEV_DEBUG: line-tables-only
         CARGO_INCREMENTAL: "0"
         CARGO_NET_GIT_FETCH_WITH_CLI: "true"
-      run: spike/ci/build-sim-app.sh
+      run: bash spike/ci/build-sim-app.sh
 
     - name: Save the cargo cache
       if: always()
@@ -80,33 +90,39 @@ runs:
       if: steps.build.outcome == 'success'
       shell: bash
       env:
+        WORKSPACE: ${{ github.workspace }}
+        TEMP_DIR: ${{ runner.temp }}
         BINARY: ${{ inputs.binary }}
         BUNDLE_ID: ${{ inputs.bundle-id }}
-      run: spike/ci/run-in-simulator.sh
+        APP_NAME: ${{ inputs.app-name }}
+      run: bash spike/ci/run-in-simulator.sh
 
     - name: Collect diagnostics
       if: always()
       shell: bash
-      run: spike/ci/collect.sh
+      env:
+        WORKSPACE: ${{ github.workspace }}
+      run: bash spike/ci/collect.sh
 
     - name: Upload results as a workflow artifact
       if: always()
       uses: actions/upload-artifact@v4
       with:
         name: spike-results-${{ inputs.package }}
-        path: results/
+        path: ${{ github.workspace }}/results/
         if-no-files-found: warn
 
     - name: Push the results branch
       if: always()
       shell: bash
       env:
+        WORKSPACE: ${{ github.workspace }}
         RESULTS_BRANCH: ${{ inputs.results-branch }}
-      run: spike/ci/push-results.sh
+      run: bash spike/ci/push-results.sh
 
     - name: Report the outcome
+      if: always()
       shell: bash
-      run: |
-        echo "status=$(cat results/status 2>/dev/null || echo missing)"
-        cat results/status-details.txt 2>/dev/null || true
-        test "$(cat results/status 2>/dev/null || echo missing)" = success
+      env:
+        WORKSPACE: ${{ github.workspace }}
+      run: bash spike/ci/report.sh
