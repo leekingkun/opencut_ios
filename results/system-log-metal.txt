@@ -1,0 +1,1335 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-29 14:38:32.976 Df backboardd[9496:8be5] [com.apple.xpc:connection] [0x103928f00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator.backboardd
+2026-11-29 14:38:32.991 Df backboardd[9496:8be5] [com.apple.xpc:connection] [0x103929040] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator.backboardd
+2026-11-29 14:38:32.991 Df backboardd[9496:8be5] [com.apple.xpc:connection] [0x103929180] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator.backboardd
+2026-11-29 14:38:33.649 Df SpringBoard[9475:8bde] [com.apple.xpc:connection] [0x10583e3d0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator.SpringBoard
+2026-11-29 14:38:33.657 Df SpringBoard[9475:8bde] [com.apple.xpc:connection] [0x1065dc000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator.SpringBoard
+2026-11-29 14:38:33.657 Df SpringBoard[9475:8bde] [com.apple.xpc:connection] [0x1065dc140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator.SpringBoard
+2026-11-29 14:38:35.070 Df launchd_sim[9468:8cc5] [user/501:] failed lookup: name = com.apple.metal.simulator.chronod, flags = 0x1, requestor = chronod[9532], error = 3: No such process
+2026-11-29 14:38:35.070 Df chronod[9532:8c86] [com.apple.xpc:connection] [0x103a12d60] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:38:35.077 Df chronod[9532:8c86] [com.apple.xpc:connection] [0x104148000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:38:35.077 Df chronod[9532:8c86] [com.apple.xpc:connection] [0x104148140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:38:37.078 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.643 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.655 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.688 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.771 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.780 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.876 A  backboardd[9496:8c08] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.881 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:37.956 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.027 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.031 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.033 A  backboardd[9496:8c3d] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.051 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.079 A  backboardd[9496:8d75] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.085 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:38:38.102 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:38:52.273 Df launchd_sim[9468:8f7b] [user/501:] failed lookup: name = com.apple.metal.simulator.PosterBoard, flags = 0x1, requestor = PosterBoard[9605], error = 3: No such process
+2026-11-29 14:38:52.277 Df PosterBoard[9605:8f6d] [com.apple.xpc:connection] [0x10399c000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:38:52.285 Df launchd_sim[9468:8cb4] [user/501:] failed lookup: name = com.apple.metal.simulator.PosterBoard, flags = 0x1, requestor = PosterBoard[9605], error = 3: No such process
+2026-11-29 14:38:52.285 Df PosterBoard[9605:8f6d] [com.apple.xpc:connection] [0x10399c140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:38:52.286 Df PosterBoard[9605:8f6d] [com.apple.xpc:connection] [0x10399c280] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:36.359 A  backboardd[9496:8c09] (Metal) Metal Compiling Shader
+2026-11-29 14:39:36.477 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:36.531 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:36.539 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:37.839 A  SpringBoard[9475:9af8] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.278 A  SpringBoard[9475:8c78] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.316 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.456 A  SpringBoard[9475:9af8] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.459 A  SpringBoard[9475:8c78] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.468 A  SpringBoard[9475:9af8] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.473 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.484 A  SpringBoard[9475:9af8] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.486 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.499 A  SpringBoard[9475:8c77] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.504 A  SpringBoard[9475:9af8] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.513 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.516 A  SpringBoard[9475:8c77] (Metal) Metal Compiling Shader
+2026-11-29 14:39:38.526 A  SpringBoard[9475:8c77] (Metal) Metal Compiling Shader
+2026-11-29 14:39:45.187 Df launchd_sim[9468:9b0c] [user/501:] failed lookup: name = com.apple.metal.simulator.nanotimekitcompaniond, flags = 0x1, requestor = nanotimekitcomp[10382], error = 3: No such process
+2026-11-29 14:39:45.187 Df nanotimekitcompaniond[10382:99da] [com.apple.xpc:connection] [0x105cfc140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:45.196 Df nanotimekitcompaniond[10382:99da] [com.apple.xpc:connection] [0x105cfc280] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:45.196 Df nanotimekitcompaniond[10382:99da] [com.apple.xpc:connection] [0x105cfc3c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:46.450 Df launchd_sim[9468:9b0c] [user/501:] failed lookup: name = com.apple.metal.simulator.healthappd, flags = 0x1, requestor = healthappd[10379], error = 3: No such process
+2026-11-29 14:39:46.451 Df healthappd[10379:996c] [com.apple.xpc:connection] [0x104fff950] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:46.463 Df healthappd[10379:996c] [com.apple.xpc:connection] [0x105550000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:46.465 Df healthappd[10379:996c] [com.apple.xpc:connection] [0x105550140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:49.094 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.126 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.134 A  SpringBoard[9475:9ce4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.174 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.285 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.289 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.300 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.307 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.309 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.318 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.323 A  SpringBoard[9475:9cdf] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.339 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.347 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.354 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.358 A  SpringBoard[9475:9ccb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.369 A  SpringBoard[9475:9b59] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.405 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.412 A  SpringBoard[9475:9b59] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.422 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.432 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.437 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.452 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.454 A  SpringBoard[9475:9cdf] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.465 A  SpringBoard[9475:9cdf] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.477 A  SpringBoard[9475:9ccb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.481 A  SpringBoard[9475:9cd6] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.493 A  SpringBoard[9475:9b59] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.498 A  SpringBoard[9475:9b59] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.571 A  SpringBoard[9475:9cee] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.577 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.588 A  SpringBoard[9475:9b59] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.592 A  SpringBoard[9475:9b59] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.617 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.620 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.630 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.636 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.640 A  SpringBoard[9475:9cee] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.647 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.651 A  SpringBoard[9475:9cd1] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.660 A  SpringBoard[9475:9cd1] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.665 A  SpringBoard[9475:9cee] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.672 A  SpringBoard[9475:9cd1] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.677 A  SpringBoard[9475:9cee] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.696 A  SpringBoard[9475:9cd1] (Metal) Metal Compiling Shader
+2026-11-29 14:39:49.700 A  SpringBoard[9475:9ce3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.010 A  SpringBoard[9475:9cd6] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.026 A  SpringBoard[9475:9cd6] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.130 A  SpringBoard[9475:9cd0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.138 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.170 A  SpringBoard[9475:9cd0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.174 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.185 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.227 A  backboardd[9496:8e7d] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.235 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.247 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.283 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.324 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.377 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.384 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.398 A  SpringBoard[9475:9cd0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.406 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.414 A  SpringBoard[9475:9ce2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.422 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.433 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.446 A  SpringBoard[9475:990d] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.456 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.465 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.473 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.476 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.484 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.485 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.500 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.528 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.574 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.589 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.591 A  backboardd[9496:8e7d] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.609 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.619 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.628 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.644 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.657 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.662 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.663 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.668 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.670 A  backboardd[9496:8e7d] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.691 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.726 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.762 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.768 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.773 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.824 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.851 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.880 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.897 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.926 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.930 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.939 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.959 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.966 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.976 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:50.984 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.002 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.002 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.011 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.017 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.043 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.048 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.048 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.077 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.086 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.089 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.124 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.139 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.143 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.150 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.153 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.157 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.170 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.176 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.184 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.185 A  SpringBoard[9475:9ce4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.192 A  SpringBoard[9475:9cec] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.198 A  SpringBoard[9475:9ce4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.199 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.211 A  SpringBoard[9475:9ce4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.220 A  SpringBoard[9475:9ce4] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.244 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.252 A  SpringBoard[9475:9cd5] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.257 A  SpringBoard[9475:9cdf] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.274 A  SpringBoard[9475:9cd5] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.301 A  SpringBoard[9475:9cd3] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.303 A  SpringBoard[9475:9cef] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.304 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.311 A  SpringBoard[9475:9cd5] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.314 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.352 A  SpringBoard[9475:9cef] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.354 A  backboardd[9496:8e7d] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.356 A  SpringBoard[9475:9ced] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.364 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.387 A  backboardd[9496:8e7d] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.394 A  backboardd[9496:9d03] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.415 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.426 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.448 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.456 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.473 A  SpringBoard[9475:8c77] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.475 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.481 A  SpringBoard[9475:9ce0] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.485 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.504 A  backboardd[9496:9d02] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.511 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.513 A  SpringBoard[9475:9cef] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.520 A  SpringBoard[9475:9cd5] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.608 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:39:51.625 A  backboardd[9496:8c15] (Metal) Metal Compiling Shader
+2026-11-29 14:39:58.793 Df launchd_sim[9468:97ab] [user/501:] failed lookup: name = com.apple.metal.simulator.WidgetRenderer_Default, flags = 0x1, requestor = WidgetRenderer_[10545], error = 3: No such process
+2026-11-29 14:39:58.793 Df WidgetRenderer_Default[10545:9d92] [com.apple.xpc:connection] [0x10151f0b0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:58.796 Df WidgetRenderer_Default[10545:9d92] [com.apple.xpc:connection] [0x101d48000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:58.796 Df WidgetRenderer_Default[10545:9d92] [com.apple.xpc:connection] [0x101d48140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:39:59.924 A  WidgetRenderer_Default[10545:9da2] (Metal) Metal Compiling Shader
+2026-11-29 14:39:59.993 A  backboardd[9496:9db1] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.170 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.386 A  WidgetRenderer_Default[10545:9dac] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.412 A  WidgetRenderer_Default[10545:9dac] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.789 A  backboardd[9496:9cff] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.823 A  backboardd[9496:9db1] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.832 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:40:00.858 A  backboardd[9496:9db1] (Metal) Metal Compiling Shader
+2026-11-29 14:40:07.056 Df launchd_sim[9468:9d51] [user/501:] failed lookup: name = com.apple.metal.simulator.SleepWidgetExtension, flags = 0x1, requestor = SleepWidgetExte[10530], error = 3: No such process
+2026-11-29 14:40:07.057 Df SleepWidgetExtension[10530:9d88] [com.apple.xpc:connection] [0x10596f670] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:07.065 Df SleepWidgetExtension[10530:9d88] [com.apple.xpc:connection] [0x106158000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:07.084 Df SleepWidgetExtension[10530:9d88] [com.apple.xpc:connection] [0x106158140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:12.881 Df launchd_sim[9468:9b10] [user/501:] failed lookup: name = com.apple.metal.simulator.BackgroundShortcutRunner, flags = 0x1, requestor = BackgroundShort[10421], error = 3: No such process
+2026-11-29 14:40:12.882 Df BackgroundShortcutRunner[10421:9c12] [com.apple.xpc:connection] [0x1029e8c80] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:12.883 Df BackgroundShortcutRunner[10421:9c12] [com.apple.xpc:connection] [0x1029e8dc0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:12.884 Df BackgroundShortcutRunner[10421:9c12] [com.apple.xpc:connection] [0x1029e8f00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:15.761 Df launchd_sim[9468:9e8d] [user/501:] failed lookup: name = com.apple.metal.simulator.PridePosterExtension, flags = 0x1, requestor = PridePosterExte[10603], error = 3: No such process
+2026-11-29 14:40:15.761 Df PridePosterExtension[10603:9f71] [com.apple.xpc:connection] [0x103af8530] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:15.762 Df PridePosterExtension[10603:9f71] [com.apple.xpc:connection] [0x104134000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:15.762 Df PridePosterExtension[10603:9f71] [com.apple.xpc:connection] [0x104134140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:24.378 Df launchd_sim[9468:9b10] [user/501:] failed lookup: name = com.apple.metal.simulator.iconservicesagent, flags = 0x1, requestor = iconservicesage[9537], error = 3: No such process
+2026-11-29 14:40:24.378 Df iconservicesagent[9537:8d0e] [com.apple.xpc:connection] [0x105dc4500] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:24.383 Df iconservicesagent[9537:8d0e] [com.apple.xpc:connection] [0x105dc4640] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:24.384 Df iconservicesagent[9537:8d0e] [com.apple.xpc:connection] [0x105dc4780] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:24.550 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.144 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.186 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.219 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.228 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.231 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.241 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.245 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.252 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.259 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.267 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.288 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.293 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.300 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.315 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.323 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.333 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.336 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.342 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.350 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.360 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.370 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.383 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.390 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.415 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.437 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.474 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.504 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.534 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.548 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.557 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.565 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.569 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.602 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.605 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.616 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.619 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.623 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.626 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.656 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.661 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.673 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.677 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.703 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.705 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.714 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.724 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.735 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.754 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.761 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.767 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.771 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.777 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.804 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.807 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.828 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.853 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.866 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.872 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.882 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.887 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.898 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.904 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.906 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.938 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.950 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.956 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.970 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:25.973 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.020 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.023 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.036 Df launchd_sim[9468:9e8d] [user/501:] failed lookup: name = com.apple.metal.simulator.MercuryPosterExtension, flags = 0x1, requestor = MercuryPosterEx[10658], error = 3: No such process
+2026-11-29 14:40:26.036 Df MercuryPosterExtension[10658:a07e] [com.apple.xpc:connection] [0x10639c280] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:26.037 Df MercuryPosterExtension[10658:a07e] [com.apple.xpc:connection] [0x10639c3c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:26.038 Df MercuryPosterExtension[10658:a07e] [com.apple.xpc:connection] [0x10639c500] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:26.046 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.067 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.076 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.081 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.086 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.094 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.097 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.127 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.131 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.143 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.147 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.177 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.180 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.192 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.201 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.206 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.261 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.266 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.279 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.318 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.322 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.331 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.338 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.340 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.348 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.354 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.379 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.382 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.392 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.402 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.405 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.410 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.413 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.420 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.432 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.435 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.439 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.447 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.457 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.461 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.478 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.481 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.493 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.509 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.519 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.529 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.536 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.547 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.550 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.558 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.564 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.569 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.572 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.576 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.598 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.611 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.620 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.624 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.643 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.656 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.660 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.668 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.672 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.692 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.695 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.781 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.785 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.809 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.813 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.822 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.827 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.858 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:26.861 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.190 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.213 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.218 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.230 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.238 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.256 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.272 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.293 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.315 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.327 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.339 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.367 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.415 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.444 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.475 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.485 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.500 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.508 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.516 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.519 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.523 A  SpringBoard[9475:9b90] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.530 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.538 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.546 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.551 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.561 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.581 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.582 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.591 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.595 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.607 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.612 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.616 A  MercuryPosterExtension[10658:a08e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.618 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.643 A  MercuryPosterExtension[10658:a088] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.652 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.657 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.665 A  SpringBoard[9475:9ceb] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.665 A  MercuryPosterExtension[10658:a08c] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.669 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.684 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.888 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.916 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.926 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.926 A  backboardd[9496:9d01] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.946 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:27.993 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.003 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.037 A  SpringBoard[9475:9b90] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.064 A  backboardd[9496:a0cf] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.750 A  backboardd[9496:a0ce] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.794 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.799 A  backboardd[9496:8c65] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.825 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.844 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.863 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.876 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.880 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.905 Df MercuryPosterExtension[10658:a07e] [com.apple.PosterKit:Rendering] <PRRenderer 0x106151b80> Memory reclamation: Posting kCARenderMetalLayerMarkPurgeable notification.
+2026-11-29 14:40:28.905 Df MercuryPosterExtension[10658:a07e] [com.apple.PosterKit:Rendering] <PRRenderer 0x106151b80> Memory reclamation: Posted kCARenderMetalLayerMarkPurgeable notification.
+2026-11-29 14:40:28.911 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:28.914 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.229 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.255 A  SpringBoard[9475:9ccf] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.276 A  SpringBoard[9475:9ccf] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.289 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.330 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.338 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.382 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.392 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.409 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.462 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.480 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.510 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.516 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.519 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.529 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.535 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.555 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.567 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.570 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.570 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.580 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.592 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.597 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.615 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.624 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.635 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.647 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.662 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.664 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.667 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.670 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.671 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.680 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.682 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.692 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.692 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.694 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.697 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.700 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.704 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.705 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.709 A  iconservicesagent[9537:a08d] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.710 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.715 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.738 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.739 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.741 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.745 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.756 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.758 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.760 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.761 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.783 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.788 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.790 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.791 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.802 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.804 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.811 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.825 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.825 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.833 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.836 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.848 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.862 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.871 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.874 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.878 A  SpringBoard[9475:9b53] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.883 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.907 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.909 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.915 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.919 Df MercuryPosterExtension[10658:a07e] [com.apple.PosterKit:Rendering] <PRRenderer 0x106151b80> Memory reclamation: Posting kCARenderMetalLayerMarkPurgeable notification.
+2026-11-29 14:40:29.919 Df MercuryPosterExtension[10658:a07e] [com.apple.PosterKit:Rendering] <PRRenderer 0x106151b80> Memory reclamation: Posted kCARenderMetalLayerMarkPurgeable notification.
+2026-11-29 14:40:29.940 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.948 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.988 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:29.992 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.018 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.029 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.064 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.068 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.198 A  backboardd[9496:9d01] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.228 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.321 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.325 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.357 A  SpringBoard[9475:9cb8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.360 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.372 A  SpringBoard[9475:9cb8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.375 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.409 A  SpringBoard[9475:9cb8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.412 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.471 A  SpringBoard[9475:9cc4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.480 A  SpringBoard[9475:9cb8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.491 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.515 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.531 A  SpringBoard[9475:9cc4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.550 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.576 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.584 A  SpringBoard[9475:9c68] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.617 A  SpringBoard[9475:9cd4] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.621 A  SpringBoard[9475:9af7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.680 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.693 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.703 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.716 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.718 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.734 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.763 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.773 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.785 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.792 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.802 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.819 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.832 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.846 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.873 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.880 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.910 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.923 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.934 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.939 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.944 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.982 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:30.985 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.144 A  SpringBoard[9475:9cc6] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.167 A  SpringBoard[9475:9cc5] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.300 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.305 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.328 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.333 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.345 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.351 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.363 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.368 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.448 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.458 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.477 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.480 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.516 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.522 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.621 A  SpringBoard[9475:9cc7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.628 A  SpringBoard[9475:9c6a] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.649 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.659 A  SpringBoard[9475:9c6a] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.664 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.666 A  SpringBoard[9475:9cc6] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.676 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.679 A  SpringBoard[9475:9c6a] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.683 A  SpringBoard[9475:9cc6] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.693 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.712 A  SpringBoard[9475:9c6a] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.715 A  SpringBoard[9475:9cc6] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.840 A  SpringBoard[9475:9cc6] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.861 A  SpringBoard[9475:9cc6] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.869 A  SpringBoard[9475:9c6a] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.889 A  SpringBoard[9475:9cc8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.973 E  iconservicesagent[9537:8d0e] [com.apple.coreimage:api] CILoadBinaryArchive Failed loading the binary archive from file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/CoreImage.framework/coreui_archive_bin.metallib with error: Error Domain=MTLBinaryArchiveDomain Code=1 "Invalid URL" UserInfo={NSLocalizedDescription=Invalid URL}
+2026-11-29 14:40:31.973 E  iconservicesagent[9537:8d0e] [com.apple.coreimage:api] +[CIContext loadArchiveWithURL:] Failed loading binary archive from file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/CoreImage.framework/coreui_archive_bin.metallib
+2026-11-29 14:40:31.978 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:31.981 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.001 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.006 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.021 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.038 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.048 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.061 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.114 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.139 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.207 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.211 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.216 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.223 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.234 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.249 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.255 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.268 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.280 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.308 A  iconservicesagent[9537:a05e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.765 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.772 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.795 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:32.797 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:33.695 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:33.717 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.166 A  WidgetRenderer_Default[10545:9dab] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.177 A  WidgetRenderer_Default[10545:9dab] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.180 A  WidgetRenderer_Default[10545:9dab] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.191 A  WidgetRenderer_Default[10545:a0e7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.207 A  WidgetRenderer_Default[10545:a0e7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.224 A  WidgetRenderer_Default[10545:9dab] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.229 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.556 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.578 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.586 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.591 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.942 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.946 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.970 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.972 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.983 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:34.992 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.014 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.030 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.293 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.299 A  iconservicesagent[9537:8d0e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.334 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.339 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.534 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.538 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.564 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.567 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.816 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.835 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.843 A  iconservicesagent[9537:8d0e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.847 A  iconservicesagent[9537:8d0e] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.861 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.867 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.892 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:35.895 A  iconservicesagent[9537:a104] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.141 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.144 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.167 A  iconservicesagent[9537:a062] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.170 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.396 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.416 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.423 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.428 A  iconservicesagent[9537:a086] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.456 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:36.461 A  iconservicesagent[9537:8d11] (Metal) Metal Compiling Shader
+2026-11-29 14:40:39.458 Df launchd_sim[9468:9e8d] [user/501:] failed lookup: name = com.apple.metal.simulator.com.apple.MapKit.SnapshotService, flags = 0x1, requestor = com.apple.MapKi[10702], error = 3: No such process
+2026-11-29 14:40:39.458 Df com.apple.MapKit.SnapshotService[10702:a1da] [com.apple.xpc:connection] [0x1030dca00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:39.459 Df com.apple.MapKit.SnapshotService[10702:a1da] [com.apple.xpc:connection] [0x1030dc000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:39.459 Df com.apple.MapKit.SnapshotService[10702:a1da] [com.apple.xpc:connection] [0x1030dc140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:41.451 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:41.717 Df launchd_sim[9468:9b10] [user/501:] failed lookup: name = com.apple.metal.simulator.NewsToday2, flags = 0x1, requestor = NewsToday2[10472], error = 3: No such process
+2026-11-29 14:40:41.717 Df NewsToday2[10472:9bda] [com.apple.xpc:connection] [0x107dc8c80] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:41.718 Df NewsToday2[10472:9bda] [com.apple.xpc:connection] [0x107dc8a00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:41.718 Df NewsToday2[10472:9bda] [com.apple.xpc:connection] [0x107dc8f00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:43.307 A  com.apple.MapKit.SnapshotService[10702:a1da] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.334 A  com.apple.MapKit.SnapshotService[10702:a1da] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.340 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.344 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.356 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.449 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.459 A  com.apple.MapKit.SnapshotService[10702:a1da] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.463 A  com.apple.MapKit.SnapshotService[10702:a1da] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.480 A  com.apple.MapKit.SnapshotService[10702:a1da] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.497 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.502 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.612 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.626 A  com.apple.MapKit.SnapshotService[10702:a1da] (Metal) Metal Compiling Shader
+2026-11-29 14:40:43.633 A  com.apple.MapKit.SnapshotService[10702:a1d8] (Metal) Metal Compiling Shader
+2026-11-29 14:40:44.789 A  WidgetRenderer_Default[10545:a0e7] (Metal) Metal Compiling Shader
+2026-11-29 14:40:44.798 A  WidgetRenderer_Default[10545:9da5] (Metal) Metal Compiling Shader
+2026-11-29 14:40:44.801 A  WidgetRenderer_Default[10545:9da5] (Metal) Metal Compiling Shader
+2026-11-29 14:40:46.930 Df launchd_sim[9468:9e5a] [user/501:] failed lookup: name = com.apple.metal.simulator.FitnessWidget, flags = 0x1, requestor = FitnessWidget[10736], error = 3: No such process
+2026-11-29 14:40:46.930 Df FitnessWidget[10736:a225] [com.apple.xpc:connection] [0x10ac8f130] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:46.933 Df FitnessWidget[10736:a225] [com.apple.xpc:connection] [0x10b99c000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:46.934 Df FitnessWidget[10736:a225] [com.apple.xpc:connection] [0x10b99c140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:56.186 Df launchd_sim[9468:9e5e] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthCycleTrackingWidgetExtension, flags = 0x1, requestor = HealthCycleTrac[10959], error = 3: No such process
+2026-11-29 14:40:56.186 Df HealthCycleTrackingWidgetExtension[10959:a4a6] [com.apple.xpc:connection] [0x1036b0eb0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:56.188 Df HealthCycleTrackingWidgetExtension[10959:a4a6] [com.apple.xpc:connection] [0x1036b0ff0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:56.188 Df HealthCycleTrackingWidgetExtension[10959:a4a6] [com.apple.xpc:connection] [0x103d58000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:56.983 Df launchd_sim[9468:9e5a] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthMedicationsWidgetExtension, flags = 0x1, requestor = HealthMedicatio[10992], error = 3: No such process
+2026-11-29 14:40:56.983 Df HealthMedicationsWidgetExtension[10992:a505] [com.apple.xpc:connection] [0x10538fd30] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:56.984 Df HealthMedicationsWidgetExtension[10992:a505] [com.apple.xpc:connection] [0x10538fe70] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:40:56.984 Df HealthMedicationsWidgetExtension[10992:a505] [com.apple.xpc:connection] [0x10595c000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:00.633 Df launchd_sim[9468:a5e2] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthPlansWidgetExtension, flags = 0x1, requestor = HealthPlansWidg[11051], error = 3: No such process
+2026-11-29 14:41:00.633 Df HealthPlansWidgetExtension[11051:a5b9] [com.apple.xpc:connection] [0x102d72170] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:00.635 Df HealthPlansWidgetExtension[11051:a5b9] [com.apple.xpc:connection] [0x103534000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:00.636 Df HealthPlansWidgetExtension[11051:a5b9] [com.apple.xpc:connection] [0x103534140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:02.371 Df launchd_sim[9468:a5e2] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthMentalHealthWidgetExtension, flags = 0x1, requestor = HealthMentalHea[11077], error = 3: No such process
+2026-11-29 14:41:02.371 Df HealthMentalHealthWidgetExtension[11077:a623] [com.apple.xpc:connection] [0x101226340] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:02.372 Df HealthMentalHealthWidgetExtension[11077:a623] [com.apple.xpc:connection] [0x101224fc0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:02.372 Df HealthMentalHealthWidgetExtension[11077:a623] [com.apple.xpc:connection] [0x101958000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:02.872 Df launchd_sim[9468:a5e2] [user/501:] failed lookup: name = com.apple.metal.simulator.MirroredWidgetExtension, flags = 0x1, requestor = MirroredWidgetE[11093], error = 3: No such process
+2026-11-29 14:41:02.873 Df MirroredWidgetExtension[11093:a64b] [com.apple.xpc:connection] [0x109181680] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:02.873 Df MirroredWidgetExtension[11093:a64b] [com.apple.xpc:connection] [0x10b138000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:02.873 Df MirroredWidgetExtension[11093:a64b] [com.apple.xpc:connection] [0x10b138140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:06.813 A  FitnessWidget[10736:a29a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:07.354 A  FitnessWidget[10736:a29a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:07.674 A  FitnessWidget[10736:a2a6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:08.352 A  FitnessWidget[10736:a29a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:08.656 A  FitnessWidget[10736:a290] (Metal) Metal Compiling Shader
+2026-11-29 14:41:08.750 A  FitnessWidget[10736:a2a6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:09.207 A  FitnessWidget[10736:a290] (Metal) Metal Compiling Shader
+2026-11-29 14:41:09.877 Df FitnessWidget[10736:a225] [com.apple.vfx:VFX] MetalShaderCache: /Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.Fitness.FitnessWidget/com.apple.metal
+2026-11-29 14:41:13.153 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:41:13.241 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:41:13.283 A  backboardd[9496:a26d] (Metal) Metal Compiling Shader
+2026-11-29 14:41:13.292 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:41:13.622 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.326 A  backboardd[9496:a26d] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.438 A  SpringBoard[9475:9cd6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.487 A  SpringBoard[9475:9cd6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.529 A  SpringBoard[9475:9cd0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.552 A  SpringBoard[9475:9cd1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.700 A  SpringBoard[9475:8c78] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.712 A  SpringBoard[9475:9c87] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.767 A  SpringBoard[9475:9c87] (Metal) Metal Compiling Shader
+2026-11-29 14:41:18.777 A  SpringBoard[9475:9cd0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.132 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.172 A  WidgetRenderer_Default[10545:ab25] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.183 A  WidgetRenderer_Default[10545:ab25] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.196 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.203 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.211 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.216 A  WidgetRenderer_Default[10545:9da9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.237 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.240 A  WidgetRenderer_Default[10545:ab25] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.248 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.252 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.289 A  WidgetRenderer_Default[10545:9da9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.294 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.314 A  WidgetRenderer_Default[10545:9da9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.327 A  WidgetRenderer_Default[10545:a0c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.472 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:19.527 A  backboardd[9496:9ded] (Metal) Metal Compiling Shader
+2026-11-29 14:41:20.466 A  backboardd[9496:a26d] (Metal) Metal Compiling Shader
+2026-11-29 14:41:20.495 A  backboardd[9496:ab29] (Metal) Metal Compiling Shader
+2026-11-29 14:41:20.532 A  backboardd[9496:a26d] (Metal) Metal Compiling Shader
+2026-11-29 14:41:20.545 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.204 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.307 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.390 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.411 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.460 A  backboardd[9496:b2ab] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.503 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.547 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.562 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.604 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.613 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.616 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.659 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.697 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.719 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.752 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.814 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.866 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.876 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.894 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.900 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.917 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.923 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:41.936 A  backboardd[9496:b2ab] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.186 Df launchd_sim[9468:a962] [user/501:] failed lookup: name = com.apple.metal.simulator.spike-upstream-example, flags = 0x1, requestor = spike-upstream-[11776], error = 3: No such process
+2026-11-29 14:41:42.186 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e1c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:42.188 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e300] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:42.188 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e440] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:42.469 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.783 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.811 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.814 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.825 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.831 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.844 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.846 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.853 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.855 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.863 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.865 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.872 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.875 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.884 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.886 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.892 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.894 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:47.371 Df launchd_sim[9468:b2c2] [user/501:] failed lookup: name = com.apple.metal.simulator.RhizomePoster, flags = 0x1, requestor = RhizomePoster[12355], error = 3: No such process
+2026-11-29 14:41:47.371 Df RhizomePoster[12355:b3ba] [com.apple.xpc:connection] [0x10194da40] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:47.373 Df RhizomePoster[12355:b3ba] [com.apple.xpc:connection] [0x10194de00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:47.373 Df RhizomePoster[12355:b3ba] [com.apple.xpc:connection] [0x10194dcc0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:47.496 Df launchd_sim[9468:b2bd] [user/501:] failed lookup: name = com.apple.metal.simulator.MercuryPosterExtension, flags = 0x1, requestor = MercuryPosterEx[12356], error = 3: No such process
+2026-11-29 14:41:47.497 Df MercuryPosterExtension[12356:b3bd] [com.apple.xpc:connection] [0x105524f00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:47.501 Df MercuryPosterExtension[12356:b3bd] [com.apple.xpc:connection] [0x105525040] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:47.502 Df MercuryPosterExtension[12356:b3bd] [com.apple.xpc:connection] [0x105525180] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:47.524 Df MercuryPosterExtension[12356:b3bd] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.MercuryPoster/com.apple.metal//functions.list)
+2026-11-29 14:41:47.525 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.039 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.134 Df launchd_sim[9468:b2c2] [user/501:] failed lookup: name = com.apple.metal.simulator.KaleidoscopePoster, flags = 0x1, requestor = KaleidoscopePos[12357], error = 3: No such process
+2026-11-29 14:41:48.134 Df KaleidoscopePoster[12357:b3c2] [com.apple.xpc:connection] [0x107d9cdc0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:48.134 Df KaleidoscopePoster[12357:b3c2] [com.apple.xpc:connection] [0x107d9cf00] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:48.135 Df KaleidoscopePoster[12357:b3c2] [com.apple.xpc:connection] [0x107d9d040] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:48.152 E  KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalBinaryArchives] [NTKKaleidoscopeShaders] Created a CLKUIMetalBinaryArchive object with name (NTKKaleidoscopeShaders) but MTLBinaryArchive failed to load
+2026-11-29 14:41:48.153 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.279 A  RhizomePoster[12355:b3c4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.280 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.289 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.303 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.307 A  RhizomePoster[12355:b3c4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.308 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.310 A  RhizomePoster[12355:b3c4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.314 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.316 A  RhizomePoster[12355:b3c4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.319 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.324 A  RhizomePoster[12355:b3c5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.327 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.328 A  RhizomePoster[12355:b3c5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.339 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.343 A  RhizomePoster[12355:b3c5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.345 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.346 A  RhizomePoster[12355:b3c5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.356 A  RhizomePoster[12355:b3c5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.358 A  RhizomePoster[12355:b3c5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.362 A  RhizomePoster[12355:b3c8] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.371 A  KaleidoscopePoster[12357:b3dc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.381 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.386 A  KaleidoscopePoster[12357:b3dc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.388 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.393 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.395 A  KaleidoscopePoster[12357:b3dc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.399 A  KaleidoscopePoster[12357:b3dc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.401 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.405 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.407 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.411 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.413 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.417 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.419 A  KaleidoscopePoster[12357:b3dc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.421 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.426 A  KaleidoscopePoster[12357:b3dc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.428 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.598 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.605 A  KaleidoscopePoster[12357:b3d9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.607 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.611 A  KaleidoscopePoster[12357:b3d9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.613 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.615 A  KaleidoscopePoster[12357:b3d9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.616 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.622 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.623 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.625 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.630 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.632 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.644 A  KaleidoscopePoster[12357:b3dd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.648 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.650 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.652 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.658 A  KaleidoscopePoster[12357:b3d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.661 A  KaleidoscopePoster[12357:b3dd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.664 A  KaleidoscopePoster[12357:b3db] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.731 Df launchd_sim[9468:b2bd] [user/501:] failed lookup: name = com.apple.metal.simulator.GradientPosterExtension, flags = 0x1, requestor = GradientPosterE[12358], error = 3: No such process
+2026-11-29 14:41:48.731 Df GradientPosterExtension[12358:b3de] [com.apple.xpc:connection] [0x10955a440] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:48.731 Df GradientPosterExtension[12358:b3de] [com.apple.xpc:connection] [0x10955a800] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:48.731 Df GradientPosterExtension[12358:b3de] [com.apple.xpc:connection] [0x10955a940] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:48.736 A  GradientPosterExtension[12358:b3fc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.819 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.829 Df MercuryPosterExtension[12356:b3bd] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.MercuryPoster/com.apple.metal//libraries.list)
+2026-11-29 14:41:48.830 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.833 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.847 A  MercuryPosterExtension[12356:b3c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.852 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.856 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.866 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.873 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.888 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.894 A  MercuryPosterExtension[12356:b3c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.897 A  MercuryPosterExtension[12356:b3c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.915 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.928 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.932 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.948 A  MercuryPosterExtension[12356:b3c9] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.960 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.968 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.982 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.987 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.990 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:48.993 A  backboardd[9496:b2a4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.000 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.003 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.009 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.021 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.023 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.028 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.030 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.038 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.042 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.056 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.066 A  MercuryPosterExtension[12356:b3cd] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.087 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.379 Df launchd_sim[9468:b2bd] [user/501:] failed lookup: name = com.apple.metal.simulator.Unity2025Poster, flags = 0x1, requestor = Unity2025Poster[12364], error = 3: No such process
+2026-11-29 14:41:49.379 Df Unity2025Poster[12364:b3f5] [com.apple.xpc:connection] [0x105184000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:49.380 Df Unity2025Poster[12364:b3f5] [com.apple.xpc:connection] [0x105184140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:49.380 Df Unity2025Poster[12364:b3f5] [com.apple.xpc:connection] [0x105184280] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:49.411 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.686 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.698 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.701 A  GradientPosterExtension[12358:b3fc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.710 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.712 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.714 A  GradientPosterExtension[12358:b3fc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.719 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.720 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.723 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.728 A  GradientPosterExtension[12358:b3fc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.731 A  GradientPosterExtension[12358:b3fc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.743 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.747 A  GradientPosterExtension[12358:b3fc] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.750 A  GradientPosterExtension[12358:b3fa] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.753 A  GradientPosterExtension[12358:b3fb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.761 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.765 A  GradientPosterExtension[12358:b3fb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.768 A  GradientPosterExtension[12358:b3fb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:49.773 A  GradientPosterExtension[12358:b3fb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.231 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.240 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.242 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.246 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.248 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.249 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.251 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.257 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.258 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.261 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.267 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.270 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.285 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.288 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.290 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.292 A  Unity2025Poster[12364:b418] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.300 A  Unity2025Poster[12364:b416] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.302 A  Unity2025Poster[12364:b418] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.305 A  Unity2025Poster[12364:b414] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.472 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.480 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.482 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.486 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.488 A  MercuryPosterExtension[12356:b3cf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.490 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.492 A  MercuryPosterExtension[12356:b3cf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.499 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.501 A  MercuryPosterExtension[12356:b3cf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.504 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.510 A  MercuryPosterExtension[12356:b3cf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.513 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.526 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.529 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.530 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.532 A  MercuryPosterExtension[12356:b3cb] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.539 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.541 A  MercuryPosterExtension[12356:b3cf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.545 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:50.742 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:51.426 Df launchd_sim[9468:b2cb] [user/501:] failed lookup: name = com.apple.metal.simulator.PridePosterExtension, flags = 0x1, requestor = PridePosterExte[12389], error = 3: No such process
+2026-11-29 14:41:51.426 Df PridePosterExtension[12389:b462] [com.apple.xpc:connection] [0x10124c530] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:51.427 Df PridePosterExtension[12389:b462] [com.apple.xpc:connection] [0x101934000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:51.427 Df PridePosterExtension[12389:b462] [com.apple.xpc:connection] [0x101934140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:51.488 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.568 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.625 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.737 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.760 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.769 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.779 A  backboardd[9496:b2b1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.791 A  backboardd[9496:a613] (Metal) Metal Compiling Shader
+2026-11-29 14:41:51.964 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.002 Df launchd_sim[9468:9e5a] [user/501:] failed lookup: name = com.apple.metal.simulator.PridePosterExtension, flags = 0x1, requestor = PridePosterExte[12393], error = 3: No such process
+2026-11-29 14:41:52.002 Df PridePosterExtension[12393:b483] [com.apple.xpc:connection] [0x101814530] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:52.003 Df PridePosterExtension[12393:b483] [com.apple.xpc:connection] [0x101d34000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:52.003 Df PridePosterExtension[12393:b483] [com.apple.xpc:connection] [0x101d34140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:52.107 Df launchd_sim[9468:b2cc] [user/501:] failed lookup: name = com.apple.metal.simulator.AegirPoster, flags = 0x1, requestor = AegirPoster[12392], error = 3: No such process
+2026-11-29 14:41:52.107 Df AegirPoster[12392:b47d] [com.apple.xpc:connection] [0x104944820] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:52.108 Df AegirPoster[12392:b47d] [com.apple.xpc:connection] [0x1047828a0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:52.108 Df AegirPoster[12392:b47d] [com.apple.xpc:connection] [0x104782e80] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:52.286 A  AegirPoster[12392:b48b] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.376 Df PridePosterExtension[12393:b483] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.PridePoster.PridePosterExtension/com.apple.metal//functions.list)
+2026-11-29 14:41:52.377 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.637 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.644 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.646 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.652 A  PridePosterExtension[12393:b493] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.658 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.662 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.672 A  PridePosterExtension[12393:b493] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.675 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.680 A  PridePosterExtension[12393:b493] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.733 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.740 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.742 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.746 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.747 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.749 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.751 A  PridePosterExtension[12393:b495] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.757 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.758 A  PridePosterExtension[12393:b499] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.761 A  PridePosterExtension[12393:b499] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.766 A  PridePosterExtension[12393:b499] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.768 A  PridePosterExtension[12393:b499] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.779 A  PridePosterExtension[12389:b490] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.780 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.782 A  PridePosterExtension[12393:b499] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.784 A  PridePosterExtension[12393:b4be] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.786 A  PridePosterExtension[12393:b4be] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.794 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.799 A  PridePosterExtension[12393:b49c] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.804 A  PridePosterExtension[12393:b4be] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.815 A  PridePosterExtension[12389:b490] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.819 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.921 Df PridePosterExtension[12389:b490] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.PridePoster.PridePosterExtension/com.apple.metal//libraries.list)
+2026-11-29 14:41:52.921 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.923 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.924 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.927 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.933 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.934 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.938 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.943 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.944 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.947 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.951 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.954 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.966 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.968 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.969 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.971 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.979 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.981 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:41:52.985 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.174 A  AegirPoster[12392:b486] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.181 A  AegirPoster[12392:b48b] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.185 A  AegirPoster[12392:b48b] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.187 A  AegirPoster[12392:b486] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.189 A  AegirPoster[12392:b48b] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.193 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.198 A  AegirPoster[12392:b48b] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.199 A  AegirPoster[12392:b486] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.202 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.207 A  AegirPoster[12392:b486] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.209 A  AegirPoster[12392:b489] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.220 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.223 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.224 A  AegirPoster[12392:b489] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.226 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.233 A  AegirPoster[12392:b489] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.237 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.240 A  AegirPoster[12392:b48a] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.512 E  KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalBinaryArchives] [NTKKaleidoscopeShaders] Created a CLKUIMetalBinaryArchive object with name (NTKKaleidoscopeShaders) but MTLBinaryArchive failed to load
+2026-11-29 14:41:53.674 Df launchd_sim[9468:b2cc] [user/501:] failed lookup: name = com.apple.metal.simulator.AegirPoster, flags = 0x1, requestor = AegirPoster[12404], error = 3: No such process
+2026-11-29 14:41:53.674 Df AegirPoster[12404:b4c9] [com.apple.xpc:connection] [0x1065d6090] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:53.674 Df AegirPoster[12404:b4c9] [com.apple.xpc:connection] [0x104e84380] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:53.675 Df AegirPoster[12404:b4c9] [com.apple.xpc:connection] [0x1065d62d0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:53.786 Df AegirPoster[12404:b4d3] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.NanoUniverse.AegirProxyApp.AegirPoster/com.apple.metal//libraries.list)
+2026-11-29 14:41:53.787 A  AegirPoster[12404:b4d1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:53.947 Df AegirPoster[12392:b47d] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:53.966 Df AegirPoster[12392:b47d] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:54.021 Df AegirPoster[12404:b4d3] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.NanoUniverse.AegirProxyApp.AegirPoster/com.apple.metal//functions.list)
+2026-11-29 14:41:54.021 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.028 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.031 A  AegirPoster[12404:b4d1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.033 A  AegirPoster[12404:b4d1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.034 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.036 A  AegirPoster[12404:b4d0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.041 A  AegirPoster[12404:b4d1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.042 A  AegirPoster[12404:b4d0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.045 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.051 A  AegirPoster[12404:b4d0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.053 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.065 A  AegirPoster[12404:b4d1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.067 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.068 A  AegirPoster[12404:b4d0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.070 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.077 A  AegirPoster[12404:b4d1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.080 A  AegirPoster[12404:b4d6] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.084 A  AegirPoster[12404:b4d0] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.252 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:54.293 A  MercuryPosterExtension[12356:b3cf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.295 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.302 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.308 A  MercuryPosterExtension[12356:b47e] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.312 A  MercuryPosterExtension[12356:b47e] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.322 A  MercuryPosterExtension[12356:b47e] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.329 A  MercuryPosterExtension[12356:b3ce] (Metal) Metal Compiling Shader
+2026-11-29 14:41:54.526 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:54.734 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:54.752 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:55.873 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:41:55.914 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:41:55.962 Df AegirPoster[12392:b47d] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:41:55.991 Df AegirPoster[12392:b47d] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:00.764 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.768 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.771 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.773 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.776 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.781 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.785 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.790 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.798 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:00.801 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:01.705 E  KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalBinaryArchives] [NTKKaleidoscopeShaders] Created a CLKUIMetalBinaryArchive object with name (NTKKaleidoscopeShaders) but MTLBinaryArchive failed to load
+2026-11-29 14:42:02.245 Df launchd_sim[9468:b693] [user/501:] failed lookup: name = com.apple.metal.simulator.ExtragalacticPoster, flags = 0x1, requestor = ExtragalacticPo[12581], error = 3: No such process
+2026-11-29 14:42:02.245 Df ExtragalacticPoster[12581:b692] [com.apple.xpc:connection] [0x109db5f40] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:02.246 Df ExtragalacticPoster[12581:b692] [com.apple.xpc:connection] [0x109db61c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:02.247 Df ExtragalacticPoster[12581:b692] [com.apple.xpc:connection] [0x109db6300] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:02.259 A  ExtragalacticPoster[12581:b69d] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.594 A  ExtragalacticPoster[12581:b69d] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.602 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:02.611 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.615 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.616 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.618 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.629 A  ExtragalacticPoster[12581:b6a0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.635 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.637 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.641 A  ExtragalacticPoster[12581:b6a0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.650 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.653 A  ExtragalacticPoster[12581:b6a0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.672 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.675 A  ExtragalacticPoster[12581:b69c] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.677 A  ExtragalacticPoster[12581:b6a0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.679 A  ExtragalacticPoster[12581:b69d] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.687 A  ExtragalacticPoster[12581:b69d] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.692 A  ExtragalacticPoster[12581:b6a0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:02.696 A  ExtragalacticPoster[12581:b69d] (Metal) Metal Compiling Shader
+2026-11-29 14:42:03.342 A  backboardd[9496:b2a1] (Metal) Metal Compiling Shader
+2026-11-29 14:42:03.380 A  backboardd[9496:afbf] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.093 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:05.123 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:05.412 Df launchd_sim[9468:b6fa] [user/501:] failed lookup: name = com.apple.metal.simulator.WeatherPoster, flags = 0x1, requestor = WeatherPoster[12610], error = 3: No such process
+2026-11-29 14:42:05.412 Df WeatherPoster[12610:b6e9] [com.apple.xpc:connection] [0x1061da580] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:05.412 Df WeatherPoster[12610:b6e9] [com.apple.xpc:connection] [0x1061da6c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:05.413 Df WeatherPoster[12610:b6e9] [com.apple.xpc:connection] [0x1061da800] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:05.421 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.502 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.507 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.511 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.526 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.531 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.539 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.540 Df launchd_sim[9468:b693] [user/501:] failed lookup: name = com.apple.metal.simulator.WeatherPoster, flags = 0x1, requestor = WeatherPoster[12613], error = 3: No such process
+2026-11-29 14:42:05.540 Df WeatherPoster[12613:b6ef] [com.apple.xpc:connection] [0x1099ea440] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:05.540 Df WeatherPoster[12613:b6ef] [com.apple.xpc:connection] [0x1099ea6c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:05.541 Df WeatherPoster[12613:b6ef] [com.apple.xpc:connection] [0x1099ea800] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:05.543 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.550 Df WeatherPoster[12613:b6fd] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.Posters.WeatherPosterApp.WeatherPoster/com.apple.metal//libraries.list)
+2026-11-29 14:42:05.552 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.552 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.555 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.559 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.562 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.568 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.571 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.578 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.583 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.592 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.814 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.823 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.827 A  WeatherPoster[12610:b6f5] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.834 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.835 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.839 A  WeatherPoster[12610:b6f5] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.848 Df WeatherPoster[12613:b6fd] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.Posters.WeatherPosterApp.WeatherPoster/com.apple.metal//functions.list)
+2026-11-29 14:42:05.849 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.851 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.854 A  WeatherPoster[12610:b6f5] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.858 A  WeatherPoster[12610:b6f5] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.861 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.863 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.864 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.866 A  WeatherPoster[12610:b6f5] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.876 A  WeatherPoster[12613:b700] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.877 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.878 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.880 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.881 A  WeatherPoster[12610:b6f5] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.881 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.883 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.887 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.888 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.891 A  WeatherPoster[12613:b700] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.893 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.896 A  WeatherPoster[12613:b700] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.898 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.898 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.901 A  WeatherPoster[12610:b6f4] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.919 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.922 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.924 A  WeatherPoster[12613:b700] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.928 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.936 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.942 A  WeatherPoster[12613:b6fb] (Metal) Metal Compiling Shader
+2026-11-29 14:42:05.948 A  WeatherPoster[12613:b6fc] (Metal) Metal Compiling Shader
+2026-11-29 14:42:06.972 E  KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalBinaryArchives] [NTKKaleidoscopeShaders] Created a CLKUIMetalBinaryArchive object with name (NTKKaleidoscopeShaders) but MTLBinaryArchive failed to load
+2026-11-29 14:42:08.566 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:08.584 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:08.590 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:08.675 E  KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalBinaryArchives] [NTKKaleidoscopeShaders] Created a CLKUIMetalBinaryArchive object with name (NTKKaleidoscopeShaders) but MTLBinaryArchive failed to load
+2026-11-29 14:42:09.784 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:09.923 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:10.268 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.288 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.339 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.341 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.432 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.452 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.498 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.511 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.553 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.558 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.588 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.599 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:10.599 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.049 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.085 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.085 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.090 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.112 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.118 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.124 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.152 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.159 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.166 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.183 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.194 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.222 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.226 A  PridePosterExtension[12389:b480] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.235 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.469 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.510 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.557 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.582 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.664 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.680 A  PridePosterExtension[12389:b79f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.705 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.719 A  PridePosterExtension[12389:b79e] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.925 A  PridePosterExtension[12389:b48f] (Metal) Metal Compiling Shader
+2026-11-29 14:42:11.931 A  PridePosterExtension[12389:b481] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.038 Df launchd_sim[9468:b6a3] [user/501:] failed lookup: name = com.apple.metal.simulator.PhotosPosterProvider, flags = 0x1, requestor = PhotosPosterPro[12667], error = 3: No such process
+2026-11-29 14:42:12.038 Df PhotosPosterProvider[12667:b799] [com.apple.xpc:connection] [0x105de21c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:12.039 Df PhotosPosterProvider[12667:b799] [com.apple.xpc:connection] [0x105de2440] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:12.039 Df PhotosPosterProvider[12667:b799] [com.apple.xpc:connection] [0x105de2580] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:12.050 A  PhotosPosterProvider[12667:b7b0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.451 A  PhotosPosterProvider[12667:b7ae] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.470 A  PhotosPosterProvider[12667:b7b0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.475 A  PhotosPosterProvider[12667:b7b3] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.477 A  PhotosPosterProvider[12667:b7b0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.479 A  PhotosPosterProvider[12667:b7b3] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.495 A  PhotosPosterProvider[12667:b7ae] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.514 A  PhotosPosterProvider[12667:b7b3] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.518 A  PhotosPosterProvider[12667:b7b0] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.525 A  PhotosPosterProvider[12667:b7ae] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.541 A  PhotosPosterProvider[12667:b7b3] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.568 A  PhotosPosterProvider[12667:b7b3] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.746 A  PhotosPosterProvider[12667:b7ac] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.757 A  PhotosPosterProvider[12667:b7ac] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.759 A  PhotosPosterProvider[12667:b7af] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.764 A  PhotosPosterProvider[12667:b7af] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.774 A  PhotosPosterProvider[12667:b7ac] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.783 A  PhotosPosterProvider[12667:b7ac] (Metal) Metal Compiling Shader
+2026-11-29 14:42:12.787 A  PhotosPosterProvider[12667:b7ac] (Metal) Metal Compiling Shader
+2026-11-29 14:42:15.457 E  KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalBinaryArchives] [NTKKaleidoscopeShaders] Created a CLKUIMetalBinaryArchive object with name (NTKKaleidoscopeShaders) but MTLBinaryArchive failed to load
+2026-11-29 14:42:16.549 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:16.578 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:16.833 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:17.701 Df KaleidoscopePoster[12357:b3c2] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:17.831 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:17.858 Df AegirPoster[12404:b4c9] [com.apple.ClockKitUI:MetalQuadView] dealloc CLKUIMetalQuadView subclass CLKUIMetalQuadView
+2026-11-29 14:42:20.608 Df launchd_sim[9468:b7b5] [user/501:] failed lookup: name = com.apple.metal.simulator.MercuryPosterExtension, flags = 0x1, requestor = MercuryPosterEx[12696], error = 3: No such process
+2026-11-29 14:42:20.608 Df MercuryPosterExtension[12696:b877] [com.apple.xpc:connection] [0x1098403c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:20.613 Df MercuryPosterExtension[12696:b877] [com.apple.xpc:connection] [0x109840500] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:20.613 Df MercuryPosterExtension[12696:b877] [com.apple.xpc:connection] [0x109840640] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:20.626 Df MercuryPosterExtension[12696:b877] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.MercuryPoster/com.apple.metal//functions.list)
+2026-11-29 14:42:21.151 Df MercuryPosterExtension[12696:b877] (libCoreFSCache.dylib) list file already locked (/Users/runner/Library/Developer/CoreSimulator/Devices/A6703320-223E-45AD-9A81-05D07BD09591/data/Library/Caches/com.apple.MercuryPoster/com.apple.metal//libraries.list)
+2026-11-29 14:42:31.964 Df launchd_sim[9468:b6fa] [user/501:] failed lookup: name = com.apple.metal.simulator.SleepWidgetExtension, flags = 0x1, requestor = SleepWidgetExte[12682], error = 3: No such process
+2026-11-29 14:42:31.972 Df SleepWidgetExtension[12682:b813] [com.apple.xpc:connection] [0x101b67410] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:31.999 Df launchd_sim[9468:b6fa] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthMentalHealthWidgetExtension, flags = 0x1, requestor = HealthMentalHea[12683], error = 3: No such process
+2026-11-29 14:42:31.999 Df SleepWidgetExtension[12682:b813] [com.apple.xpc:connection] [0x102158000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:32.011 Df HealthMentalHealthWidgetExtension[12683:b844] [com.apple.xpc:connection] [0x1056a6340] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:32.014 Df launchd_sim[9468:b6a3] [user/501:] failed lookup: name = com.apple.metal.simulator.SleepWidgetExtension, flags = 0x1, requestor = SleepWidgetExte[12682], error = 3: No such process
+2026-11-29 14:42:32.041 Df HealthMentalHealthWidgetExtension[12683:b844] [com.apple.xpc:connection] [0x1056a4fc0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:32.048 Df SleepWidgetExtension[12682:b813] [com.apple.xpc:connection] [0x102158140] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:32.048 Df launchd_sim[9468:b6fa] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthMentalHealthWidgetExtension, flags = 0x1, requestor = HealthMentalHea[12683], error = 3: No such process
+2026-11-29 14:42:32.063 Df HealthMentalHealthWidgetExtension[12683:b844] [com.apple.xpc:connection] [0x105d58000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:43.467 Df launchd_sim[9468:c0a1] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthMedicationsWidgetExtension, flags = 0x1, requestor = HealthMedicatio[13717], error = 3: No such process
+2026-11-29 14:42:43.503 Df HealthMedicationsWidgetExtension[13717:c1b6] [com.apple.xpc:connection] [0x100e7fd30] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:43.511 Df HealthMedicationsWidgetExtension[13717:c1b6] [com.apple.xpc:connection] [0x100e7fe70] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:43.513 Df HealthMedicationsWidgetExtension[13717:c1b6] [com.apple.xpc:connection] [0x10155c000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:59.380 Df launchd_sim[9468:c836] [user/501:] failed lookup: name = com.apple.metal.simulator.HealthCycleTrackingWidgetExtension, flags = 0x1, requestor = HealthCycleTrac[14374], error = 3: No such process
+2026-11-29 14:42:59.380 Df HealthCycleTrackingWidgetExtension[14374:c845] [com.apple.xpc:connection] [0x105c28eb0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:59.382 Df HealthCycleTrackingWidgetExtension[14374:c845] [com.apple.xpc:connection] [0x105c28ff0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:42:59.383 Df HealthCycleTrackingWidgetExtension[14374:c845] [com.apple.xpc:connection] [0x106558000] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:43:09.448 Df log[14981:0] [com.apple.log:] log run noninteractively, parent: 9468 (launchd_sim), args: 'log' 'show' '--last' '10m' '--style' 'compact' '--predicate' 'eventMessage CONTAINS[c] "metal" OR eventMessage CONTAINS[c] "gpui"'

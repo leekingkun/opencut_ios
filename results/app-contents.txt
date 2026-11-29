@@ -1,0 +1,7 @@
+total 88992
+drwxr-xr-x  3 runner  staff        96 Nov 29 14:38 _CodeSignature
+drwxr-xr-x  5 runner  staff       160 Nov 29 14:38 .
+drwxr-xr-x  8 runner  staff       256 Nov 29 14:38 ..
+-rw-r--r--  1 runner  staff      1569 Nov 29 14:38 Info.plist
+-rwxr-xr-x  1 runner  staff  45559408 Nov 29 14:38 spike-upstream-example
+target/aarch64-apple-ios-sim/debug/spike-upstream-example: Mach-O 64-bit executable arm64

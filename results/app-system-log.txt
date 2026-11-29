@@ -1,0 +1,186 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-11-29 14:41:41.975 Df spike-upstream-example[11776:b2b3] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-11-29 14:41:41.976 Df spike-upstream-example[11776:b2b3] [com.apple.xpc:connection] [0x1082ac350] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-29 14:41:41.993 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x1082b0480] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-11-29 14:41:41.995 Df spike-upstream-example[11776:b296] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x1082ae980> for initial
+2026-11-29 14:41:41.998 Df spike-upstream-example[11776:b296] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x1082ae980> for CADisplay KVO
+2026-11-29 14:41:42.000 Df spike-upstream-example[11776:b296] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-11-29 14:41:42.003 Df spike-upstream-example[11776:b296] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-11-29 14:41:42.004 Df spike-upstream-example[11776:b296] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-11-29 14:41:42.030 A  spike-upstream-example[11776:b2b5] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-11-29 14:41:42.051 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-11-29 14:41:42.052 Df spike-upstream-example[11776:b296] [com.apple.runningboard:connection] Initializing connection
+2026-11-29 14:41:42.052 Df spike-upstream-example[11776:b296] [com.apple.runningboard:process] Removing all cached process handles
+2026-11-29 14:41:42.052 Df spike-upstream-example[11776:b296] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-11-29 14:41:42.052 Df spike-upstream-example[11776:b296] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-11-29 14:41:42.052 Df spike-upstream-example[11776:b2b7] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-11-29 14:41:42.053 Df spike-upstream-example[11776:b296] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-11-29 14:41:42.055 Df spike-upstream-example[11776:b2b4] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-11-29 14:41:42.056 Df spike-upstream-example[11776:b296] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x108918a60; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-11-29 14:41:42.056 Df spike-upstream-example[11776:b2b4] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-11-29 14:41:42.056 Df spike-upstream-example[11776:b296] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x1088fc640 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-11-29 14:41:42.056 Df spike-upstream-example[11776:b296] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x1088fc640 com.apple.frontboard.systemappservices> sent handshake
+2026-11-29 14:41:42.057 Df spike-upstream-example[11776:b296] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x108918de0>
+2026-11-29 14:41:42.057 Df spike-upstream-example[11776:b2b4] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x1089c8230>
+2026-11-29 14:41:42.057 Df spike-upstream-example[11776:b2b4] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-11-29 14:41:42.057 Df spike-upstream-example[11776:b2b4] [com.apple.xpc:connection] [0x10895cc80] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-11-29 14:41:42.060 A  spike-upstream-example[11776:b2b3] (RunningBoardServices) didChangeInheritances
+2026-11-29 14:41:42.062 Df spike-upstream-example[11776:b2b7] [com.apple.runningboard:connection] Handshake succeeded
+2026-11-29 14:41:42.062 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-11-29 14:41:42.062 Df spike-upstream-example[11776:b2b7] [com.apple.runningboard:connection] Identity resolved as app<app.opencut.spike.upstream-example((null))>
+2026-11-29 14:41:42.063 Df spike-upstream-example[11776:b2b4] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x1089c8230>
+2026-11-29 14:41:42.064 Df spike-upstream-example[11776:b2b4] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x108881200>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 684 (elapsed = 0).
+2026-11-29 14:41:42.067 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-11-29 14:41:42.067 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-11-29 14:41:42.068 Df spike-upstream-example[11776:b296] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-11-29 14:41:42.068 Df spike-upstream-example[11776:b296] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-11-29 14:41:42.069 Df spike-upstream-example[11776:b296] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-11-29 14:41:42.069 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-11-29 14:41:42.069 Df spike-upstream-example[11776:b296] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-11-29 14:41:42.070 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-11-29 14:41:42.070 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-11-29 14:41:42.073 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-11-29 14:41:42.074 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-11-29 14:41:42.075 Df spike-upstream-example[11776:b296] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-11-29 14:41:42.076 Df spike-upstream-example[11776:b296] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-11-29 14:41:42.076 Df spike-upstream-example[11776:b296] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-11-29 14:41:42.076 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-11-29 14:41:42.077 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-11-29 14:41:42.078 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-11-29 14:41:42.079 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-11-29 14:41:42.080 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-11-29 14:41:42.080 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-11-29 14:41:42.081 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-11-29 14:41:42.081 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-11-29 14:41:42.082 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-11-29 14:41:42.083 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-11-29 14:41:42.085 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895cf00] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-11-29 14:41:42.087 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-11-29 14:41:42.087 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-11-29 14:41:42.088 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-11-29 14:41:42.091 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-11-29 14:41:42.092 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-11-29 14:41:42.093 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-11-29 14:41:42.093 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-11-29 14:41:42.094 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-11-29 14:41:42.094 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-11-29 14:41:42.094 Df spike-upstream-example[11776:b2b4] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-11-29 14:41:42.110 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-11-29 14:41:42.111 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-11-29 14:41:42.112 Df spike-upstream-example[11776:b2b5] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-11-29 14:41:42.122 Df spike-upstream-example[11776:b296] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-11-29 14:41:42.122 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895d2c0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-11-29 14:41:42.124 Df spike-upstream-example[11776:b2b4] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-11-29 14:41:42.126 Df spike-upstream-example[11776:b296] [com.apple.app_launch_measurement:ApplicationLaunch] alm_acquire_pageins_recording_assertion: acquired pageins recording assertion!
+2026-11-29 14:41:42.131 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e78c84e8>
+2026-11-29 14:41:42.131 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x1089c8230>
+2026-11-29 14:41:42.131 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x1089c8230>
+2026-11-29 14:41:42.132 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x108ab0700>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 684 (elapsed = 0).
+2026-11-29 14:41:42.132 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-11-29 14:41:42.133 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.134 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.134 Df spike-upstream-example[11776:b296] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x108b4cd90>; with scene: <UIWindowScene: 0x1082b2940>
+2026-11-29 14:41:42.135 Df spike-upstream-example[11776:b296] [com.apple.BacklightServices:scenes] 0x108846e50 setDelegate:<0x108846dc0 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:app.opencut.spike.upstream-example-default
+2026-11-29 14:41:42.135 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.135 Df spike-upstream-example[11776:b296] [com.apple.UIKit:EventDeferring] [0x108b4ce00] Initialized with scene: <UIWindowScene: 0x1082b2940>; behavior: <_UIEventDeferringBehavior_iOS: 0x108b79580>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b2b7] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x108884420; process scope; status: target> was:none
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x1082b2940; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.opencut.spike.upstream-example-default
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:EventDeferring] [0x108b4ce00] Scene target of event deferring environments did update: scene: 0x1082b2940; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x1082b2940; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.opencut.spike.upstream-example-default
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x108846a30: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x1082b2940; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x1082b2940: Window scene became target of keyboard environment
+2026-11-29 14:41:42.137 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.138 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.138 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.186 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e1c0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:42.188 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e300] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:42.188 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e440] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-11-29 14:41:42.192 E  spike-upstream-example[11776:b296] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-11-29 14:41:42.192 Df spike-upstream-example[11776:b296] (libCoreFSCache.dylib) Invalidating cache
+2026-11-29 14:41:42.192 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e580] activating connection: mach=false listener=false peer=false name=com.apple.MTLCompilerService
+2026-11-29 14:41:42.468 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10895e6c0] activating connection: mach=false listener=false peer=false name=com.apple.MTLCompilerService
+2026-11-29 14:41:42.469 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.656 Df spike-upstream-example[11776:b2b5] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-11-29 14:41:42.656 Df spike-upstream-example[11776:b2b5] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x108ab0700>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 684 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x1e78c84e8>
+2026-11-29 14:41:42.656 Df spike-upstream-example[11776:b2b5] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x1089c8230> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x108ab0700>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 684 (elapsed = 1))
+2026-11-29 14:41:42.783 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.811 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.814 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.825 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.831 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.844 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.846 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.853 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.855 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.863 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.865 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.872 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.875 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.884 A  spike-upstream-example[11776:b2b5] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.886 A  spike-upstream-example[11776:b2b4] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.892 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.894 A  spike-upstream-example[11776:b2b7] (Metal) Metal Compiling Shader
+2026-11-29 14:41:42.933 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Orientation] <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0) Scene updated orientation preferences: none -> ( Pu Ll Lr )
+2026-11-29 14:41:42.941 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-11-29 14:41:42.941 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x1082b2940: Window became key in scene: UIWindow: 0x1089d0000; contextId: 0x5E2D82BF: reason: UIWindowScene: 0x1082b2940: Window requested to become key in scene: 0x1089d0000
+2026-11-29 14:41:42.942 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x1082b2940; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x1089d0000; reason: UIWindowScene: 0x1082b2940: Window requested to become key in scene: 0x1089d0000
+2026-11-29 14:41:42.942 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x1089d0000; contextId: 0x5E2D82BF; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.opencut.spike.upstream-example-default
+2026-11-29 14:41:42.942 Df spike-upstream-example[11776:b296] [com.apple.UIKit:EventDeferring] [0x108b4ce00] Begin local event deferring requested for token: 0x108887060; environments: 1; reason: UIWindowScene: 0x1082b2940: Begin event deferring in keyboardFocus for window: 0x1089d0000
+2026-11-29 14:41:42.944 Df spike-upstream-example[11776:b2b5] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x108884420; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.opencut.spike.upstream-example-default; status: ancestor> was:target
+2026-11-29 14:41:42.957 Df spike-upstream-example[11776:b2b7] [com.apple.xpc:connection] [0x10b888f00] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-11-29 14:41:42.991 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.993 Df spike-upstream-example[11776:b296] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.opencut.spike.upstream-example-default  persistentID: 4F27C726-5116-44B1-971B-C67AF044F9B0
+2026-11-29 14:41:42.993 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+2026-11-29 14:41:42.993 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-11-29 14:41:42.993 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-11-29 14:41:42.994 Df spike-upstream-example[11776:b296] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-11-29 14:41:42.996 Df spike-upstream-example[11776:b2b5] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-11-29 14:41:42.996 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:42.996 Df spike-upstream-example[11776:b2b5] [com.apple.xpc:session] [0x1089c8f00] Session created.
+2026-11-29 14:41:42.996 Df spike-upstream-example[11776:b2b5] [com.apple.xpc:session] [0x1089c8f00] Session created from connection [0x10b88a800]
+2026-11-29 14:41:42.996 Df spike-upstream-example[11776:b2b5] [com.apple.xpc:connection] [0x10b88a800] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-11-29 14:41:42.996 Df spike-upstream-example[11776:b2b5] [com.apple.xpc:session] [0x1089c8f00] Session activated
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b2b5] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
+2026-11-29 14:41:43.001 E  spike-upstream-example[11776:b2b5] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [588FDC48-DA2D-42DD-BBF4-3EDCF6C94946] (reporting strategy default)>
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [6F50626C-DDD3-4729-81EE-D1433AB8D07F] (reporting strategy default)>
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.network:activity] Set activity <nw_activity 50:1 [588FDC48-DA2D-42DD-BBF4-3EDCF6C94946] (reporting strategy default)> as the global parent
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x108881200>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 684 (elapsed = 1), _expireHandler: (null)
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x1089c8230> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x108881200>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 684 (elapsed = 1))
+2026-11-29 14:41:43.001 Df spike-upstream-example[11776:b296] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x1089c8230> for task identifier: 1
+2026-11-29 14:41:43.002 Df spike-upstream-example[11776:b296] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-11-29 14:41:43.002 Df spike-upstream-example[11776:b296] [com.apple.UIKit:EventDeferring] [0x108b4ce00] Scene target of event deferring environments did update: scene: 0x1082b2940; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-11-29 14:41:43.002 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x1082b2940; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.opencut.spike.upstream-example-default
+2026-11-29 14:41:43.002 Df spike-upstream-example[11776:b296] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-11-29 14:41:43.003 Df spike-upstream-example[11776:b296] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.opencut.spike.upstream-example-default  persistentID: 4F27C726-5116-44B1-971B-C67AF044F9B0
+2026-11-29 14:41:43.003 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:43.004 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:43.004 Df spike-upstream-example[11776:b296] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.opencut.spike.upstream-example-default  persistentID: 4F27C726-5116-44B1-971B-C67AF044F9B0
+2026-11-29 14:41:43.004 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-11-29 14:41:43.005 Df spike-upstream-example[11776:b296] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-11-29 14:41:43.005 Df spike-upstream-example[11776:b296] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-11-29 14:41:43.008 Df spike-upstream-example[11776:b296] [com.apple.KeyboardArbiter:Client] startConnection
+2026-11-29 14:41:43.010 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10b888280] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-11-29 14:41:43.014 Df spike-upstream-example[11776:b296] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-11-29 14:41:43.025 A  spike-upstream-example[11776:b2b7] (RunningBoardServices) didChangeInheritances
+2026-11-29 14:41:43.025 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyboardSceneDelegate] forceReloadInputViews
+2026-11-29 14:41:43.026 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyboardSceneDelegate] Reloading input views for key-window scene responder: <(null): 0x0; > force:Y
+2026-11-29 14:41:43.026 Df spike-upstream-example[11776:b296] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-11-29 14:41:43.027 Df spike-upstream-example[11776:b296] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.opencut.spike.upstream-example-default  persistentID: 4F27C726-5116-44B1-971B-C67AF044F9B0
+2026-11-29 14:41:43.028 Df spike-upstream-example[11776:b296] [com.apple.xpc:connection] [0x10b888780] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-11-29 14:41:43.033 A  spike-upstream-example[11776:b2b7] (RunningBoardServices) didChangeInheritances
+2026-11-29 14:41:43.035 Df spike-upstream-example[11776:b296] [com.apple.FrontBoard:SceneExtension] Realizing settings extension SBUISecureRenderingSettingsExtension on FBSSceneSettings
+2026-11-29 14:41:43.038 Df spike-upstream-example[11776:b296] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1082b2940> (4F27C726-5116-44B1-971B-C67AF044F9B0)
+2026-11-29 14:41:43.039 Df spike-upstream-example[11776:b296] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.opencut.spike.upstream-example-default  persistentID: 4F27C726-5116-44B1-971B-C67AF044F9B0
+2026-11-29 14:41:43.084 Df spike-upstream-example[11776:b296] [com.apple.network:activity] <nw_activity 50:1 [588FDC48-DA2D-42DD-BBF4-3EDCF6C94946] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 17689ms
+2026-11-29 14:41:43.085 Df spike-upstream-example[11776:b296] [com.apple.network:activity] <nw_activity 50:2 [6F50626C-DDD3-4729-81EE-D1433AB8D07F] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 17690ms
+2026-11-29 14:41:43.085 Df spike-upstream-example[11776:b296] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [588FDC48-DA2D-42DD-BBF4-3EDCF6C94946] (global parent) (reporting strategy default) complete (reason success)>
+2026-11-29 14:41:43.085 Df spike-upstream-example[11776:b296] [com.apple.network:activity] Unset the global parent activity
+2026-11-29 14:41:43.085 Df spike-upstream-example[11776:b296] [com.apple.app_launch_measurement:ApplicationLaunch] alm_release_pageins_recording_assertion: releasing pageins recording assertion
+2026-11-29 14:41:43.085 E  spike-upstream-example[11776:b2b7] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-11-29 14:41:48.383 Df spike-upstream-example[11776:b296] [com.apple.KeyboardArbiter:Client] RX sceneBecameFocused:(null)

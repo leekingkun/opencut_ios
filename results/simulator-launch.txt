@@ -1,0 +1,5 @@
+t=10s app_alive=yes
+t=20s app_alive=yes
+t=30s app_alive=yes
+t=40s app_alive=yes
+console exit=0
