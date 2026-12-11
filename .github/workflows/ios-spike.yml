@@ -9,11 +9,12 @@
 #   2. opencut-shell: OpenCut's desktop app built against Zed main.
 #
 # Every job pushes its logs and screenshots to `spike-results/<job>`.
+#
+# On demand only: pushes are handled by ios-device.yml, which builds the
+# unsigned iPhone .ipa.
 name: iOS spike (throwaway)
 
 on:
-  push:
-    branches: [main, "spike/**"]
   workflow_dispatch:
 
 # A newer push to the same branch cancels the older run.

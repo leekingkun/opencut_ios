@@ -1,0 +1,62 @@
+# THROWAWAY PROBE. Not part of OpenCut.
+#
+# Question: can OpenCut's desktop shell be built for a real iPhone
+# (aarch64-apple-ios) and, once signed with a free Apple ID through
+# Sideloadly, run on an iPhone 17?
+#
+# Builds a release binary, wraps it in an unsigned .ipa and force-pushes it to
+# the `spike-device` branch, which gives a direct download link:
+#   https://github.com/<owner>/<repo>/raw/refs/heads/spike-device/device-build/OpenCut.ipa
+name: iOS device probe (throwaway)
+
+on:
+  push:
+    branches: [main, "spike/**"]
+  workflow_dispatch:
+
+# A newer push to the same branch cancels the older run.
+concurrency:
+  group: ios-device-${{ github.ref }}
+  cancel-in-progress: true
+
+# Only used to push the .ipa to the `spike-device` branch.
+permissions:
+  contents: write
+
+jobs:
+  device-ipa:
+    name: "OpenCut shell as an unsigned iPhone .ipa"
+    runs-on: macos-26
+    timeout-minutes: 150
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Build the device .ipa and publish it
+        shell: bash
+        env:
+          WORKSPACE: ${{ github.workspace }}
+          TEMP_DIR: ${{ runner.temp }}
+          PACKAGE: opencut-desktop
+          BINARY: opencut-desktop
+          BUNDLE_ID: app.opencut.spike.device
+          APP_NAME: OpenCut
+          IOS_TARGET: aarch64-apple-ios
+          IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+          BRANCH: spike-device
+          CARGO_TERM_COLOR: never
+          CARGO_PROFILE_RELEASE_STRIP: symbols
+          CARGO_INCREMENTAL: "0"
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+        run: |
+          rustup show
+          rustup target add "$IOS_TARGET"
+          bash spike/ci/build-device-ipa.sh
+
+      - name: Upload the build record as a workflow artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: opencut-device-build-record
+          path: ${{ github.workspace }}/results/
+          if-no-files-found: warn

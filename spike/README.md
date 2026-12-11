@@ -37,6 +37,18 @@ the runner's default `GITHUB_*` variables. The essentials (environment,
 build errors, simulator outcome) are also written as workflow annotations,
 which can be read through GitHub's API without signing in.
 
+## Device probe
+
+`ios-device.yml` runs on every push and answers the next question: can the
+shell be built for a real iPhone? `ci/build-device-ipa.sh` builds
+`opencut-desktop` in release mode for `aarch64-apple-ios`, wraps it with
+`ci/Info-device.plist` in an ad-hoc signed `.app` inside an unsigned `.ipa`,
+and force-pushes it to the `spike-device` branch together with a build record.
+Sideloadly then re-signs that `.ipa` with a free Apple ID and installs it.
+Nothing here runs the app: that is done by hand on the phone.
+
+`ios-spike.yml` now runs on demand only.
+
 ## Changes outside this folder
 
 - `Cargo.toml`: `gpui` now comes from the Zed git repository at the pinned
