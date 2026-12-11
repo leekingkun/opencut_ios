@@ -1,0 +1,43 @@
+== app bundle
+total 13904
+drwxr-xr-x  3 runner  staff       96 Dec 11 13:51 _CodeSignature
+drwxr-xr-x  5 runner  staff      160 Dec 11 13:51 .
+drwxr-xr-x  3 runner  staff       96 Dec 11 13:51 ..
+-rw-r--r--  1 runner  staff     1723 Dec 11 13:51 Info.plist
+-rwxr-xr-x  1 runner  staff  7114048 Dec 11 13:51 opencut-desktop
+
+== executable
+target/aarch64-apple-ios/release/opencut-desktop: Mach-O 64-bit executable arm64
+
+== build version (platform, minimum OS, SDK)
+target/aarch64-apple-ios/release/opencut-desktop:
+Load command 11
+      cmd LC_BUILD_VERSION
+  cmdsize 32
+ platform IOS
+    minos 15.0
+      sdk 26.5
+   ntools 1
+     tool LD
+  version 1267.0
+
+== signature
+Executable=/Users/runner/work/_temp/Payload/OpenCut.app/opencut-desktop
+Identifier=app.opencut.spike.device
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=55217 flags=0x2(adhoc) hashes=1719+3 location=embedded
+Signature=adhoc
+Info.plist entries=16
+TeamIdentifier=not set
+Sealed Resources version=2 rules=10 files=0
+
+== ipa
+-rw-r--r--  1 runner  staff  2934518 Dec 11 13:51 /Users/runner/work/_temp/OpenCut.ipa
+        0  12-11-2026 13:51   Payload/
+        0  12-11-2026 13:51   Payload/OpenCut.app/
+        0  12-11-2026 13:51   Payload/OpenCut.app/_CodeSignature/
+     1798  12-11-2026 13:51   Payload/OpenCut.app/_CodeSignature/CodeResources
+  7114048  12-11-2026 13:51   Payload/OpenCut.app/opencut-desktop
+     1723  12-11-2026 13:51   Payload/OpenCut.app/Info.plist
+---------                     -------
+  7117569                     6 files
